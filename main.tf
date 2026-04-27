@@ -1,0 +1,1 @@
+resource "azurerm_group_account" "myrg5"
